@@ -1,6 +1,6 @@
 ![Erkan Gümüşay, mimar](gorseller/profil-kapagi.jpg)
 
-Merhaba, ben Erkan. İç mekân, tadilat ve yenileme projeleri tasarlıyorum. Burada projelerimi planları, görselleri ve gezilebilen siteleriyle paylaşıyorum.
+Merhaba, ben Erkan.2021 de Mehmet Akif Ersoy Üniv. mezun olmuş bir mimarım. 2017 den bu yana aktif olarak mimari proje, tadilat ve yenileme projeleri tasarlıyorum.+55 ruhsat projesi,+15 iç mekan projesi Şuan Afyon/Sandıklı Belediyesinde Mimar olarak görev yapmaktayım. Burada projelerimi planları, görselleri ve gezilebilen siteleriyle paylaşıyorum.
 
 ## Projeler
 
