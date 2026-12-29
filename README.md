@@ -1,17 +1,23 @@
 ![Erkan Gümüşay, mimar](gorseller/profil-kapagi.jpg)
 
-> Merhaba, ben Erkan Gümüşay. 2021'de Mehmet Akif Ersoy Üniversitesi Mimarlık Bölümü'nden mezun oldum. Afyonkarahisar'da, Sandıklı Belediyesi'nde mimar olarak çalışıyorum.
->
-> 2017'den bu yana mimarlığın içindeyim. Bugüne kadar çizdiklerimden bazıları:
->
-> - 55'ten fazla ruhsat projesi
-> - 15'ten fazla iç mekân ve tadilat projesi
-> - Karavan projesi
-> - Belediye bünyesinde spor kompleksi, kafeterya, termal apart ve bungalov site projeleri
->
-> Bu günlerde, içinde restoran ve kafeterya bulunan Seyir Terası projesi üzerinde çalışıyorum.
->
-> Burada projelerimi planları, görselleri ve gezilebilen siteleriyle paylaşıyorum.
+Merhaba, ben Erkan Gümüşay. 2021'de Mehmet Akif Ersoy Üniversitesi Mimarlık Bölümü'nden mezun oldum. Afyonkarahisar'da, Sandıklı Belediyesi'nde mimar olarak çalışıyorum. 2017'den bu yana mimarlığın içindeyim.
+
+Bu günlerde, içinde restoran ve kafeterya bulunan **Seyir Terası** projesi üzerinde çalışıyorum.
+
+Burada projelerimi planları, görselleri ve gezilebilen siteleriyle paylaşıyorum.
+
+## Neler çizdim
+
+| | |
+|---|---|
+| **Ruhsat** | 55'ten fazla ruhsat projesi |
+| **İç mekân ve tadilat** | 15'ten fazla proje |
+| **Spor** | Spor kompleksi, stadyum |
+| **Kültür ve sosyal tesis** | Külliye, düğün salonu, kafeteryalar |
+| **Konaklama ve turizm** | Termal apart, bungalov site, otel dış cephe yenileme |
+| **Diğer** | Karavan |
+
+## Öne çıkan projeler
 
 | [![Nüha makam odası](gorseller/nuha-makam-odasi.jpg)](https://erkangumusay.github.io/nuha-oda/) | [![Zemin kat yenileme](gorseller/zemin-kat-yenileme.jpg)](https://erkangumusay.github.io/zahire-mimari-ic-mekan-tadilat-projeleri/) |
 |---|---|
@@ -21,10 +27,6 @@
 ## Kullandığım programlar
 
 AutoCAD · SketchUp · Lumion · Photoshop
-
-## Eğitim
-
-Mehmet Akif Ersoy Üniversitesi, Mimarlık
 
 ## İletişim
 
