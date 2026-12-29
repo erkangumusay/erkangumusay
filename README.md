@@ -1,6 +1,6 @@
 ![Erkan Gümüşay, mimar](gorseller/profil-kapagi.jpg)
 
-Merhaba, ben Erkan Gümüşay. 2021'de Mehmet Akif Ersoy Üniversitesi Mimarlık Bölümü'nden mezun oldum. Afyonkarahisar'da, Sandıklı Belediyesi'nde mimar olarak çalışıyorum. 2017'den bu yana mimarlığın içindeyim.
+Merhaba, ben Erkan Gümüşay. 2021'de Mehmet Akif Ersoy Üniversitesi Mimarlık Bölümü'nden mezun oldum. Afyonkarahisar'da, Sandıklı Belediyesi'nde mimar olarak çalışıyorum. 2017'den bu yana mimarlığın içindeyim ve aktif olarak proje üretiyorum.
 
 Bu günlerde, içinde restoran ve kafeterya bulunan **Seyir Terası** projesi üzerinde çalışıyorum.
 
