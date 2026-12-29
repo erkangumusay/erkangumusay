@@ -1,5 +1,5 @@
 ![Erkan Gümüşay, mimar](gorseller/profil-kapagi.jpg)
-
+https://github.com/erkangumusay/erkangumusay/tree/main
 Merhaba, ben Erkan Gümüşay. 2021'de Mehmet Akif Ersoy Üniversitesi Mimarlık Bölümü'nden mezun oldum. Afyonkarahisar'da, Sandıklı Belediyesi'nde mimar olarak çalışıyorum. 2017'den bu yana mimarlığın içindeyim ve aktif olarak proje üretiyorum.
 
 Bu günlerde, içinde restoran ve kafeterya bulunan **Seyir Terası** projesi üzerinde çalışıyorum.
@@ -10,7 +10,7 @@ Burada projelerimi planları, görselleri ve gezilebilen siteleriyle paylaşıyo
 
 | Tür | Projeler |
 |---|---|
-| **Ruhsat** | 55'ten fazla ruhsat projesi |
+| **Ruhsat** | 55'ten fazla mimari ruhsat projesi |
 | **İç mekân ve tadilat** | 15'ten fazla proje |
 | **Spor** | Spor kompleksi, stadyum |
 | **Kültür ve sosyal tesis** | Külliye, düğün salonu, kafeteryalar |
