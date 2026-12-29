@@ -8,7 +8,7 @@ Burada projelerimi planları, görselleri ve gezilebilen siteleriyle paylaşıyo
 
 ## Neler çizdim
 
-| | |
+| Tür | Projeler |
 |---|---|
 | **Ruhsat** | 55'ten fazla ruhsat projesi |
 | **İç mekân ve tadilat** | 15'ten fazla proje |
